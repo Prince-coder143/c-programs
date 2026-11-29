@@ -49,6 +49,9 @@ Started: September 2026
 - Greatest Number Checker (if - else)
 - Temperature Stutas Checker (if - else)
 - Student Result and Grade Checker(if - else)
+- Largest of Three Numbers Checker (if - else)
+- Leap Year Checker (if - else)
+
 
 
 ## About This Repository
