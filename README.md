@@ -51,6 +51,7 @@ Started: September 2026
 - Student Result and Grade Checker(if - else)
 - Largest of Three Numbers Checker (if - else)
 - Leap Year Checker (if - else)
+- Simple Calculator (if - else)
 
 
 
