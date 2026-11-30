@@ -52,6 +52,7 @@ Started: September 2026
 - Largest of Three Numbers Checker (if - else)
 - Leap Year Checker (if - else)
 - Simple Calculator (if - else)
+- Discount Calculator (if - else)
 
 
 
