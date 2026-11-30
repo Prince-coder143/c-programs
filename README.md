@@ -53,6 +53,7 @@ Started: September 2026
 - Leap Year Checker (if - else)
 - Simple Calculator (if - else)
 - Discount Calculator (if - else)
+- Working Hours Checker (if - else)
 
 
 
