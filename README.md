@@ -54,7 +54,7 @@ Started: September 2026
 - Simple Calculator (if - else)
 - Discount Calculator (if - else)
 - Working Hours Checker (if - else)
-
+- Employee Bonus Eligibility (if - else)
 
 
 ## About This Repository
