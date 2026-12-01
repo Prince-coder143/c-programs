@@ -55,6 +55,7 @@ Started: September 2026
 - Discount Calculator (if - else)
 - Working Hours Checker (if - else)
 - Employee Bonus Eligibility (if - else)
+- Triangle Validity Checker (if - else)
 
 
 ## About This Repository
