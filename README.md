@@ -107,7 +107,6 @@ If and If-Else
 Switch Statement
 
 - Menu-Driven Calculator
-- Switch Statement Practice
 - Advanced Multi-Operation Calculator
 - Student Examination and Grade Management System
 - Banking Transaction Simulator
