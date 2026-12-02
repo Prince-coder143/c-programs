@@ -1,62 +1,148 @@
-# C-Programs
+# C Programming | BCA Learning Journey
+
+A collection of my C programming practice programs, exercises, and projects as I learn C programming from beginner to advanced level.
 
 ## About Me
-Name: Prince Kumar
 
-Course: BCA
-
-Started: September 2026
-
-## Topics
-- Hello world program
-- Arithmetic operators
-- Absolute value using abs()
-- Power calculation using pow()
-- Square calculation (Area, Perimeter)
-- Rectangle calculation (Area, Perimeter)
-- Circle calculation (Area, Circumference)
-- Triangle area calculation base-height method
-- Triangle area calculation using Heron formula 
-- Swap operations(Numbers, Characters)
-- Marks and percentage of 5 subjects
-- Interest calculation (SI, Amount, CI)
-- Temperature conversion (Celsius - Fahrenheit)
-- Data type size using sizeof()
-- Logical operators (AND, OR, NOT)
-- Positive numbers checker
-- Age conditions checker
-- Numbers range checker
-- Two-subject marks checker
-- Combined logical expression
-- Short-Circuit Evaluation (&&, ||)
-- Assignment Operator - Medium Practice
-- Assignment Operator - Hard Practice
-- Assignment Operator - Advance Hard Practice 
-- Increment and Decrement Operators (Practice)
-- Demonstrate Bitwise AND(&) Operators
-- Demonstrate Bitwise OR(|) Operators
-- Demonstrate Bitwise XOR(^) Operators 
-- Demonstrate Bitwise NOT(~) Operators
-- Demonstrate Bitwise Shift(<<, >>) Operators 
-- Bitwise Operators (Mixed Calculation)
-- Greatest Numbers Checker(Ternary Operator)
-- Even-Odd Number Checker(Bitwise AND Or Ternary Operator)
-- Number Sign Checker (Ternary Operator)
-- Even-Odd Numbers Checker (Ternary Operator)
-- Positive, Negative Or Zero Checker(if-else)
-- Even Or Odd Checker (if - else)
-- Voting Eligibilty Checker (if - else)
-- Greatest Number Checker (if - else)
-- Temperature Stutas Checker (if - else)
-- Student Result and Grade Checker(if - else)
-- Largest of Three Numbers Checker (if - else)
-- Leap Year Checker (if - else)
-- Simple Calculator (if - else)
-- Discount Calculator (if - else)
-- Working Hours Checker (if - else)
-- Employee Bonus Eligibility (if - else)
-- Triangle Validity Checker (if - else)
-
+- Course: Bachelor of Computer Applications (BCA)
+- Started Learning C: September 2026
+- Programming Language: C
+- Learning Level: Beginner
 
 ## About This Repository
-This repository contains my C programming practice programs as I learn C from the basics.
+
+This repository contains my C programming practice programs and projects. I created it to improve my programming fundamentals, problem-solving skills, logical thinking, and understanding of the C language.
+
+I regularly upload my programs as I complete new topics and projects.
+
+## Repository Structure
+
+- "01-Basics-and-Operators"
+- "02-Control-Flow-Statements"
+- "03-Loops"
+- "04-Functions"
+- "05-Arrays"
+
+## Topics and Programs
+
+01. C Fundamentals
+
+- Hello World Program
+- Data Types and Variables
+- Data Type Size Using "sizeof()"
+- Absolute Value Using "abs()"
+- Power Calculation Using "pow()"
+
+02. Basic Calculations and Arithmetic
+
+- Arithmetic Operators
+- Square Calculation (Area and Perimeter)
+- Rectangle Calculation (Area and Perimeter)
+- Circle Calculation (Area and Circumference)
+- Triangle Area (Base-Height Method)
+- Triangle Area Using Heron's Formula
+- Swap Operations (Numbers and Characters)
+- Marks and Percentage of 5 Subjects
+- Interest Calculation (SI, Amount and CI)
+- Temperature Conversion (Celsius to Fahrenheit)
+
+03. Operators in C
+
+Logical Operators
+
+- Logical AND ("&&")
+- Logical OR ("||")
+- Logical NOT ("!")
+- Positive Numbers Checker
+- Age Conditions Checker
+- Number Range Checker
+- Two-Subject Marks Checker
+- Combined Logical Expression
+- Short-Circuit Evaluation ("&&", "||")
+
+Assignment Operators
+
+- Medium-Level Practice
+- Hard-Level Practice
+- Advanced Hard-Level Practice
+
+Increment and Decrement Operators
+
+- Increment and Decrement Practice
+
+Bitwise Operators
+
+- Bitwise AND ("&")
+- Bitwise OR ("|")
+- Bitwise XOR ("^")
+- Bitwise NOT ("~")
+- Bitwise Shift ("<<", ">>")
+- Bitwise Operators (Mixed Calculation)
+
+Ternary Operator
+
+- Greatest Number Checker
+- Even-Odd Number Checker
+- Number Sign Checker
+
+04. Conditional Statements
+
+If and If-Else
+
+- Positive, Negative or Zero Checker
+- Even or Odd Checker
+- Voting Eligibility Checker
+- Greatest Number Checker
+- Temperature Status Checker
+- Student Result and Grade Checker
+- Largest of Three Numbers Checker
+- Leap Year Checker
+- Simple Calculator
+- Discount Calculator
+- Working Hours Checker
+- Employee Bonus Eligibility
+- Triangle Validity Checker
+
+Switch Statement
+
+- Menu-Driven Calculator
+- Switch Statement Practice
+- Advanced Multi-Operation Calculator
+- Student Examination and Grade Management System
+- Banking Transaction Simulator
+- Restaurant Food Ordering and Billing System
+- Multi-Unit Conversion System
+
+05. Loops
+
+Programs will be added as I learn this topic.
+
+06. Functions
+
+Programs will be added as I learn this topic.
+
+07. Arrays
+
+Programs will be added as I learn this topic.
+
+## Tools and Technologies
+
+- C Programming Language
+- C Compiler
+- Code Editor
+- GitHub
+
+## Learning Goals
+
+- Build strong C programming fundamentals.
+- Improve logical thinking and problem-solving skills.
+- Write clean, readable, and structured code.
+- Practice real-world programming problems.
+- Learn Data Structures and Algorithms using C.
+- Build a strong foundation for Computer Science, AI/ML, and Cyber Security.
+
+## Repository Updates
+
+This repository is updated regularly as I learn new concepts and complete programming exercises and projects.
+
+Learning step by step, one program at a time.
