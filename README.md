@@ -17,11 +17,12 @@ I regularly upload my programs as I complete new topics and projects.
 
 ## Repository Structure
 
-- "01-Basics-and-Operators"
-- "02-Control-Flow-Statements"
-- "03-Loops"
-- "04-Functions"
-- "05-Arrays"
+- "01-C-Basics"
+- "02-Operators"
+- "03-Control-Flow-Statements"
+- "04-Loops"
+- "05-Functions"
+- "06-Arrays"
 
 ## Topics and Programs
 
